@@ -1,0 +1,32 @@
+name: Algo falla
+description: El programa se cierra, da un error o el mapa sale mal
+labels: [fallo]
+body:
+  - type: markdown
+    attributes:
+      value: "Las incidencias son públicas: no pongas datos personales."
+  - type: input
+    id: version
+    attributes:
+      label: Versión de RealDrive
+      placeholder: "1.0.0 (Ayuda → Acerca de)"
+    validations:
+      required: true
+  - type: dropdown
+    id: simulador
+    attributes:
+      label: Simulador
+      options: [Assetto Corsa, BeamNG.drive, Ninguno / la app]
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué pasó y qué esperabas
+      description: Si es un defecto del mapa, el informe de calidad da sus coordenadas (lat, lon).
+    validations:
+      required: true
+  - type: textarea
+    id: informe
+    attributes:
+      label: Informe de error o diagnóstico
+      description: Pega el texto de «Copiar informe» o arrastra aquí el ZIP de Ayuda → «Exportar diagnóstico…».
+      render: text
