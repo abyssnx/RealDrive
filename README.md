@@ -28,4 +28,4 @@ Get-FileHash .\RealDrive-Setup-<versión>.exe
 
 El valor debe coincidir con el del `.sha256` (sin distinguir mayúsculas).
 
-Este repositorio solo aloja las descargas y las incidencias; el código del programa no es público. © 2026 Ares. Datos: © colaboradores de OpenStreetMap (ODbL) y demás fuentes citadas en cada mapa.
+Este repositorio solo aloja las descargas y las incidencias; el código del programa no es público. © 2026 Abyss. Datos: © colaboradores de OpenStreetMap (ODbL) y demás fuentes citadas en cada mapa.
